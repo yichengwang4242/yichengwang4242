@@ -51,9 +51,9 @@ I am a second-year **Bachelor of Engineering (Honours) student in Software Engin
 | --- | --- | --- |
 | **Java Xianxia Adventure** | A bilingual Java Swing RPG with structured game state, save/load support, automated checks, and release packaging | Portfolio release in progress |
 | **Zork Visual Experience** | Team-based visual asset planning, JSON task workflows, and React state-to-scene integration | University team project |
-| **NZ Grocery Price Tracker** | A Node.js and SQLite data application for collecting, validating, and comparing product prices | Active personal project |
+| **[Woolworths NZ Price Tracker](https://github.com/yichengwang4242/woolworths-nz-price-tracker)** | Inspired by price patterns I noticed while working part-time at Woolworths; a Node.js, SQLite, and PWA project that records weekly snapshots and compares current prices with their history | Public portfolio project |
 
-> Public project write-ups and source links are being prepared. In the meantime, feel free to contact me if you would like to discuss the engineering decisions behind these projects.
+> More project write-ups and source links are being prepared. In the meantime, feel free to contact me if you would like to discuss the engineering decisions behind these projects.
 
 ## 📊 GitHub at a glance
 
