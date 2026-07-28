@@ -39,16 +39,6 @@ I kept noticing promotion cycles and repeated price patterns during my part-time
 
 `Node.js` · `SQLite` · `JavaScript` · `PWA`
 
-<p align="center">
-  <a href="https://github.com/yichengwang4242/woolworths-nz-price-tracker">
-    <img
-      width="820"
-      src="https://raw.githubusercontent.com/yichengwang4242/woolworths-nz-price-tracker/main/docs/app-preview.png"
-      alt="Woolworths NZ Price Tracker application preview"
-    />
-  </a>
-</p>
-
 ### ☁️ Yunlan: A Xianxia Adventure
 
 I wanted to see whether cultivation, reincarnation, relationships, and different endings could work as actual game systems. It started as a small Java Swing text game and kept growing: more regions, more characters, a bilingual interface, and many more ways for a run to go wrong.
@@ -85,8 +75,6 @@ These are tools, not a checklist. If an idea needs something unfamiliar, I am us
 ## Say hello
 
 I am always happy to talk about a project, a strange bug, or an idea that might be worth trying.
-
-I am also open to software engineering internship opportunities for the 2026/27 summer, but this page is mostly a record of things I was curious enough to build.
 
 <div align="center">
   <a href="mailto:yichengwang4242@gmail.com">
