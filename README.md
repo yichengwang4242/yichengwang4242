@@ -1,73 +1,92 @@
 <div align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:1F6FEB,100:2EA043&height=210&section=header&text=Yicheng%20Wang&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Hamilton%2C%20New%20Zealand&descAlignY=58&descSize=18"
-    alt="Yicheng Wang — Software Engineering Student"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:1F6FEB,100:2EA043&height=210&section=header&text=Yicheng%20Wang&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Games%2C%20data%20tools%2C%20and%20whatever%20I%20get%20curious%20about%20next&descAlignY=58&descSize=17"
+    alt="Yicheng Wang"
   />
 
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2EA043&center=true&vCenter=true&width=720&lines=Software+Engineering+Student;Java+%26+React+Developer;Building+reliable+interactive+systems;Exploring+AI-assisted+workflows"
-      alt="Animated introduction"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=2EA043&center=true&vCenter=true&width=760&lines=I+notice+things%2C+then+build+around+them;Games%2C+data+tools%2C+and+small+experiments;Still+trying+things+-+that+is+the+fun+part"
+      alt="A few things about Yicheng"
     />
   </a>
 
   <p>
     <a href="mailto:yichengwang4242@gmail.com">
-      <img src="https://img.shields.io/badge/Email-yichengwang4242%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Yicheng Wang" />
+      <img src="https://img.shields.io/badge/Email-yichengwang4242%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Yicheng Wang" />
     </a>
     <a href="https://github.com/yichengwang4242">
-      <img src="https://img.shields.io/badge/GitHub-yichengwang4242-181717?style=for-the-badge&logo=github&logoColor=white" alt="Yicheng Wang on GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-yichengwang4242-181717?style=flat-square&logo=github&logoColor=white" alt="Yicheng Wang on GitHub" />
     </a>
+    <img src="https://komarev.com/ghpvc/?username=yichengwang4242&style=flat-square&color=2ea043&label=PROFILE+VIEWS" alt="Profile view counter" />
   </p>
-
-  <img src="https://komarev.com/ghpvc/?username=yichengwang4242&style=flat-square&color=2ea043&label=PROFILE+VIEWS" alt="Profile view counter" />
 </div>
 
-## 👋 About me
+## Hi, I'm Yicheng
 
-I am a second-year **Bachelor of Engineering (Honours) student in Software Engineering** at the University of Waikato. I enjoy turning requirements into working software, debugging across system boundaries, and improving projects until they are clear, reliable, and easy to use.
+I study software engineering at the University of Waikato in Hamilton, New Zealand.
 
-- 🎯 Seeking software engineering internship opportunities for the 2026/27 summer
-- 🧩 Interested in application development, interactive systems, automation, and practical AI workflows
-- 🌱 Currently strengthening Java, React, Python, SQL, testing, and collaborative Git workflows
-- 📍 Based in Hamilton, New Zealand
+I tend to notice something small, wonder how it works, and then lose a few evenings building around it. That is how a price pattern I noticed during shifts at Woolworths became a grocery price tracker. My interest in xianxia stories turned into a Java RPG with cultivation, choices, relationships, and multiple endings.
 
-## 🛠️ Technologies
+I do not have one fixed kind of project yet, and I am not in a hurry to choose one. Some projects are practical, some are playful, and some simply begin with: **"I wonder if this would work."**
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,react,nodejs,python,cs,html,css,git,github,vscode&perline=11" alt="Java, JavaScript, React, Node.js, Python, C#, HTML, CSS, Git, GitHub and VS Code" />
-</div>
+## Things I've been making
+
+### 🛒 [Woolworths NZ Price Tracker](https://github.com/yichengwang4242/woolworths-nz-price-tracker)
+
+I kept noticing promotion cycles and repeated price patterns during my part-time shifts, but there were too many products to follow by hand. I built a small web app to collect weekly snapshots, compare prices over time, and help me decide whether a deal is actually unusual.
+
+`Node.js` · `SQLite` · `JavaScript` · `PWA`
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL-Working%20Knowledge-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL working knowledge" />
-  <img src="https://img.shields.io/badge/JSON-Integration%20%26%20Workflows-000000?style=flat-square&logo=json&logoColor=white" alt="JSON integration and workflows" />
-  <img src="https://img.shields.io/badge/Java%20Swing-Desktop%20UI-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java Swing desktop UI" />
+  <a href="https://github.com/yichengwang4242/woolworths-nz-price-tracker">
+    <img
+      width="820"
+      src="https://raw.githubusercontent.com/yichengwang4242/woolworths-nz-price-tracker/main/docs/app-preview.png"
+      alt="Woolworths NZ Price Tracker application preview"
+    />
+  </a>
 </p>
 
-## 🚀 What I am building
+### ☁️ Yunlan: A Xianxia Adventure
 
-| Project | What it demonstrates | Status |
-| --- | --- | --- |
-| **Java Xianxia Adventure** | A bilingual Java Swing RPG with structured game state, save/load support, automated checks, and release packaging | Portfolio release in progress |
-| **Zork Visual Experience** | Team-based visual asset planning, JSON task workflows, and React state-to-scene integration | University team project |
-| **[Woolworths NZ Price Tracker](https://github.com/yichengwang4242/woolworths-nz-price-tracker)** | Inspired by price patterns I noticed while working part-time at Woolworths; a Node.js, SQLite, and PWA project that records weekly snapshots and compares current prices with their history | Public portfolio project |
+I wanted to see whether cultivation, reincarnation, relationships, and different endings could work as actual game systems. It started as a small Java Swing text game and kept growing: more regions, more characters, a bilingual interface, and many more ways for a run to go wrong.
 
-> More project write-ups and source links are being prepared. In the meantime, feel free to contact me if you would like to discuss the engineering decisions behind these projects.
+`Java` · `Swing` · `Game systems` · `Bilingual UI`
 
-## 📊 GitHub at a glance
+*I am currently tidying this one up before making the full release public.*
 
-<div align="center">
-  <img
-    width="100%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yichengwang4242&theme=github_dark"
-    alt="Yicheng Wang's GitHub activity summary"
-  />
-</div>
+### 🎮 Zork Visual Experience
 
-## 🤝 Let us connect
+In a university team project, I worked on connecting structured game state and JSON data to visual scenes. It taught me how different the same idea feels once several people have to build and agree on it together.
 
-I am always happy to discuss software projects, internship opportunities, or a difficult bug.
+`React` · `JSON workflows` · `Team project`
+
+## What I'm curious about lately
+
+- Finding useful patterns inside messy, everyday data
+- Making game choices matter instead of only changing the next line of text
+- Automating repetitive tasks that quietly waste time
+- Learning unfamiliar tools by making one real thing with them
+
+## Tools I keep reaching for
+
+`Java` · `JavaScript` · `Node.js` · `React` · `Python` · `SQL` · `Git`
+
+These are tools, not a checklist. If an idea needs something unfamiliar, I am usually willing to try it.
+
+## A little outside code
+
+- I work part-time at Woolworths, which has given me more project ideas than expected.
+- I enjoy xianxia stories, games, and worlds with rules worth figuring out.
+- I like projects that leave me with a better question than the one I started with.
+
+## Say hello
+
+I am always happy to talk about a project, a strange bug, or an idea that might be worth trying.
+
+I am also open to software engineering internship opportunities for the 2026/27 summer, but this page is mostly a record of things I was curious enough to build.
 
 <div align="center">
   <a href="mailto:yichengwang4242@gmail.com">
