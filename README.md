@@ -33,6 +33,12 @@ I do not have one fixed kind of project yet, and I am not in a hurry to choose o
 
 ## Things I've been making
 
+### 🎬 [Movie Brawl](https://github.com/yichengwang4242/movie-brawl)
+
+I have always loved classic Hong Kong cinema, especially the nostalgic films whose characters and lines stay with people for years. Since I also enjoy card games, I started turning that affection into a solo card battler. It now has a server-authoritative battle engine, three AI difficulties, a bilingual interface, and an eight-stage Shaw Studio adventure.
+
+`JavaScript` · `Node.js` · `Game systems` · `Bilingual UI`
+
 ### 🛒 [Woolworths NZ Price Tracker](https://github.com/yichengwang4242/woolworths-nz-price-tracker)
 
 I kept noticing promotion cycles and repeated price patterns during my part-time shifts, but there were too many products to follow by hand. I built a small web app to collect weekly snapshots, compare prices over time, and help me decide whether a deal is actually unusual.
