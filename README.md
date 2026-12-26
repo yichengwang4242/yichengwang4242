@@ -13,12 +13,7 @@
   </a>
 
   <p>
-    <a href="mailto:yichengwang4242@gmail.com">
-      <img src="https://img.shields.io/badge/Email-yichengwang4242%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Yicheng Wang" />
-    </a>
-    <a href="https://github.com/yichengwang4242">
-      <img src="https://img.shields.io/badge/GitHub-yichengwang4242-181717?style=flat-square&logo=github&logoColor=white" alt="Yicheng Wang on GitHub" />
-    </a>
+    <a href="mailto:yichengwang4242@gmail.com"><img src="https://img.shields.io/badge/Email-yichengwang4242%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Yicheng Wang" /></a>
     <img src="https://komarev.com/ghpvc/?username=yichengwang4242&style=flat-square&color=2ea043&label=PROFILE+VIEWS" alt="Profile view counter" />
   </p>
 </div>
@@ -27,56 +22,65 @@
 
 I study software engineering at the University of Waikato in Hamilton, New Zealand.
 
-I tend to notice something small, wonder how it works, and then lose a few evenings building around it. That is how a price pattern I noticed during shifts at Woolworths became a grocery price tracker. My interest in xianxia stories turned into a Java RPG with cultivation, choices, relationships, and multiple endings.
+I tend to notice something small, wonder how it works, and then lose a few evenings building around it. A price pattern I spotted during shifts at Woolworths became a grocery price tracker. Old Hong Kong films became a card game. Xianxia stories became a text adventure.
 
-I do not have one fixed kind of project yet, and I am not in a hurry to choose one. Some projects are practical, some are playful, and some simply begin with: **"I wonder if this would work."**
-
-## Things I've been making
+## Things I've made
 
 ### 🎬 [Movie Brawl](https://github.com/yichengwang4242/movie-brawl)
 
-I have always loved classic Hong Kong cinema, especially the nostalgic films whose characters and lines stay with people for years. Since I also enjoy card games, I started turning that affection into a solo card battler. It now has a server-authoritative battle engine, three AI difficulties, a bilingual interface, and an eight-stage Shaw Studio adventure.
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/shaw-adventure.jpg" alt="The Shaw Studio adventure in Movie Brawl" /></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/battle.jpg" alt="A battle in Movie Brawl" /></td>
+  </tr>
+</table>
 
-`JavaScript` · `Node.js` · `Game systems` · `Bilingual UI`
+I have always loved classic Hong Kong cinema, especially the films whose characters and lines stay with people for years. I also enjoy card games, so I turned the two into a solo card battler, with three AI difficulties, two languages, and an eight-stage Shaw Studio adventure.
+
+`JavaScript` · `Node.js` · `Game systems`
 
 ### 🛒 [Woolworths NZ Price Tracker](https://github.com/yichengwang4242/woolworths-nz-price-tracker)
 
-I kept noticing promotion cycles and repeated price patterns during my part-time shifts, but there were too many products to follow by hand. I built a small web app to collect weekly snapshots, compare prices over time, and help me decide whether a deal is actually unusual.
+<p><img width="100%" src="https://raw.githubusercontent.com/yichengwang4242/woolworths-nz-price-tracker/main/docs/app-preview.png" alt="The price tracker with this week's specials" /></p>
 
-`Node.js` · `SQLite` · `JavaScript` · `PWA`
+I kept noticing promotion cycles during my part-time shifts, but there were too many products to follow by hand. This small web app saves weekly prices, compares them over time, and helps me decide whether a deal is actually unusual.
+
+`Node.js` · `SQLite` · `PWA`
+
+### 🏛️ Dawn of the Republic · 共和国的黎明
+
+A political simulation where every turn is one month in a fragile republic: Weimar Germany in 1919, France in 1848, or South Korea in 1960. You answer documents, choose reforms, and try to keep enough people on your side to finish your term.
+
+`TypeScript` · `Cocos Creator` · *not public yet*
 
 ### ☁️ Yunlan: A Xianxia Adventure
 
-I wanted to see whether cultivation, reincarnation, relationships, and different endings could work as actual game systems. It started as a small Java Swing text game and kept growing: more regions, more characters, a bilingual interface, and many more ways for a run to go wrong.
+A text adventure about cultivation, reincarnation, and relationships, with many ways for a run to go wrong. It started small and kept growing.
 
-`Java` · `Swing` · `Game systems` · `Bilingual UI`
-
-*I am currently tidying this one up before making the full release public.*
+`Java` · `Swing` · *tidying it up before making it public*
 
 ### 🎮 Zork Visual Experience
 
-In a university team project, I worked on connecting structured game state and JSON data to visual scenes. It taught me how different the same idea feels once several people have to build and agree on it together.
+A university team project. I worked on connecting game state and JSON data to visual scenes, and learned how different one idea can feel once several people have to build it together.
 
-`React` · `JSON workflows` · `Team project`
+`React` · `JSON workflows`
 
 ## What I'm curious about lately
 
 - Finding useful patterns inside messy, everyday data
 - Making game choices matter instead of only changing the next line of text
 - Automating repetitive tasks that quietly waste time
-- Learning unfamiliar tools by making one real thing with them
 
 ## Tools I keep reaching for
 
-`Java` · `JavaScript` · `Node.js` · `React` · `Python` · `SQL` · `Git`
+`Java` · `JavaScript` · `TypeScript` · `Node.js` · `React` · `Python` · `SQL` · `Git`
 
 These are tools, not a checklist. If an idea needs something unfamiliar, I am usually willing to try it.
 
 ## A little outside code
 
 - I work part-time at Woolworths, which has given me more project ideas than expected.
-- I enjoy xianxia stories, games, and worlds with rules worth figuring out.
-- I like projects that leave me with a better question than the one I started with.
+- I enjoy xianxia stories, old Hong Kong films, and worlds with rules worth figuring out.
 
 ## Say hello
 
