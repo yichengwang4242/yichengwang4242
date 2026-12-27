@@ -30,26 +30,31 @@ I tend to notice something small, wonder how it works, and then lose a few eveni
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/shaw-adventure.jpg" alt="The Shaw Studio adventure in Movie Brawl" /></td>
     <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/battle.jpg" alt="A battle in Movie Brawl" /></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/collection.jpg" alt="The card collection in Movie Brawl, with characters from Hong Kong films" /></td>
   </tr>
 </table>
 
-I have always loved classic Hong Kong cinema, especially the films whose characters and lines stay with people for years. I also enjoy card games, so I turned the two into a solo card battler, with three AI difficulties, two languages, and an eight-stage Shaw Studio adventure.
+I have always loved classic Hong Kong cinema, especially the films whose characters and lines stay with people for years. I also enjoy card games, so I turned the two into a solo card battler, with three AI difficulties, English and Chinese text, and six film studio adventures of eight stages each.
 
 `JavaScript` · `Node.js` · `Game systems`
 
 ### 🛒 [Woolworths NZ Price Tracker](https://github.com/yichengwang4242/woolworths-nz-price-tracker)
 
-<p><img width="100%" src="https://raw.githubusercontent.com/yichengwang4242/woolworths-nz-price-tracker/main/docs/app-preview.png" alt="The price tracker with this week's specials" /></p>
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/woolworths-nz-price-tracker/main/docs/app-preview.png" alt="The price tracker's product list" /></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/woolworths-nz-price-tracker/main/docs/price-history.png" alt="The price history of one product" /></td>
+  </tr>
+</table>
 
 I kept noticing promotion cycles during my part-time shifts, but there were too many products to follow by hand. This small web app saves weekly prices, compares them over time, and helps me decide whether a deal is actually unusual.
 
 `Node.js` · `SQLite` · `PWA`
 
-### 🏛️ Dawn of the Republic · 共和国的黎明
+### 🏛️ Dawn of the Republic
 
-A political simulation where every turn is one month in a fragile republic: Weimar Germany in 1919, France in 1848, or South Korea in 1960. You answer documents, choose reforms, and try to keep enough people on your side to finish your term.
+A political simulation where every turn is one month in a fragile republic: Weimar Germany in 1919, South Korea in 1960, France in 1848, Colombia in 1948, or Mexico in 1911. You answer documents, choose reforms, and try to keep enough people on your side to finish your term.
 
 `TypeScript` · `Cocos Creator` · *not public yet*
 
