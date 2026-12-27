@@ -52,11 +52,11 @@ I kept noticing promotion cycles during my part-time shifts, but there were too 
 
 `Node.js` · `SQLite` · `PWA`
 
-### 🏛️ Dawn of the Republic
+### 🏛️ [Dawn of the Republic](https://github.com/yichengwang4242/DawnOfTheRepublic)
 
 A political simulation where every turn is one month in a fragile republic: Weimar Germany in 1919, South Korea in 1960, France in 1848, Colombia in 1948, or Mexico in 1911. You answer documents, choose reforms, and try to keep enough people on your side to finish your term.
 
-`TypeScript` · `Cocos Creator` · *not public yet*
+`TypeScript` · `Cocos Creator` · `Simulation`
 
 ### ☁️ Yunlan: A Xianxia Adventure
 
