@@ -1,13 +1,13 @@
 <div align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:1F6FEB,100:2EA043&height=210&section=header&text=Yicheng%20Wang&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Games%2C%20data%20tools%2C%20and%20whatever%20I%20get%20curious%20about%20next&descAlignY=58&descSize=17"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:1F6FEB,100:2EA043&height=210&section=header&text=Yicheng%20Wang&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Card%20games%2C%20political%20sims%2C%20and%20whatever%20I%20get%20curious%20about%20next&descAlignY=58&descSize=17"
     alt="Yicheng Wang"
   />
 
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=2EA043&center=true&vCenter=true&width=760&lines=I+notice+things%2C+then+build+around+them;Games%2C+data+tools%2C+and+small+experiments;Still+trying+things+-+that+is+the+fun+part"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=2EA043&center=true&vCenter=true&width=760&lines=I+notice+things%2C+then+build+around+them;Old+Hong+Kong+films+became+a+card+game;Still+trying+things+-+that+is+the+fun+part"
       alt="A few things about Yicheng"
     />
   </a>
@@ -22,39 +22,42 @@
 
 I study software engineering at the University of Waikato in Hamilton, New Zealand.
 
-I tend to notice something small, wonder how it works, and then lose a few evenings building around it. A price pattern I spotted during shifts at Woolworths became a grocery price tracker. Old Hong Kong films became a card game. Xianxia stories became a text adventure.
+I mostly make games. I tend to start from something I already love, wonder how it would play, and then lose a few evenings building around it. Old Hong Kong films became a card game. Fragile republics from the history books became a political simulation. Xianxia stories became a text adventure.
 
 ## Things I've made
 
 ### 🎬 [Movie Brawl](https://github.com/yichengwang4242/movie-brawl)
 
-<table>
-  <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/battle.jpg" alt="A battle in Movie Brawl" /></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/collection.jpg" alt="The card collection in Movie Brawl, with characters from Hong Kong films" /></td>
-  </tr>
-</table>
+<a href="https://github.com/yichengwang4242/movie-brawl">
+  <img width="100%" src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/card-art.webp" alt="Twelve card pictures from Movie Brawl: swordfighters, a monk in flames, a woman under a neon-lit umbrella, a runaway bride, and more" />
+</a>
 
 I have always loved classic Hong Kong cinema, especially the films whose characters and lines stay with people for years. I also enjoy card games, so I turned the two into a solo card battler, with three AI difficulties, English and Chinese text, and six film studio adventures of eight stages each.
 
-`JavaScript` · `Node.js` · `Game systems`
-
-### 🛒 [Woolworths NZ Price Tracker](https://github.com/yichengwang4242/woolworths-nz-price-tracker)
+**New: card art.** 131 of the 213 cards now have their own picture, all in one style, and every character has an original face rather than an actor's.
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/woolworths-nz-price-tracker/main/docs/app-preview.png" alt="The price tracker's product list" /></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/woolworths-nz-price-tracker/main/docs/price-history.png" alt="The price history of one product" /></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/battle.jpg" alt="A battle in Movie Brawl on the Golden Princess cinema stage" /></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/yichengwang4242/movie-brawl/main/docs/screenshots/collection.jpg" alt="Part of the card collection, with characters, spells and weapons from Hong Kong films" /></td>
   </tr>
 </table>
 
-I kept noticing promotion cycles during my part-time shifts, but there were too many products to follow by hand. This small web app saves weekly prices, compares them over time, and helps me decide whether a deal is actually unusual.
-
-`Node.js` · `SQLite` · `PWA`
+`JavaScript` · `Node.js` · `Game systems`
 
 ### 🏛️ [Dawn of the Republic](https://github.com/yichengwang4242/DawnOfTheRepublic)
 
-A political simulation where every turn is one month in a fragile republic: Weimar Germany in 1919, South Korea in 1960, France in 1848, Colombia in 1948, or Mexico in 1911. You answer documents, choose reforms, and try to keep enough people on your side to finish your term.
+A political simulation where every turn is one month in a fragile republic. You answer the documents on your desk, choose reforms, read the consequences in the newspaper, and try to keep enough people on your side to finish your term.
+
+| Where you govern | What you are up against |
+| --- | --- |
+| **Weimar Germany**, 1919 | Reparations, jobs, and inflation, all at once |
+| **South Korea**, 1960 | Plots in the army and debt in the villages |
+| **France**, 1848 | The June crisis, rural votes, and a presidential election |
+| **Colombia**, 1948 | Partisan violence in the countryside |
+| **Mexico**, 1911 | Rebelling peasants on one side, plotting generals on the other |
+
+Playable in English and Chinese. Each country is a set of data files, so a new scenario is mostly new writing rather than new code.
 
 `TypeScript` · `Cocos Creator` · `Simulation`
 
@@ -70,10 +73,15 @@ A university team project. I worked on connecting game state and JSON data to vi
 
 `React` · `JSON workflows`
 
+### 🛒 A smaller one
+
+[Woolworths NZ Price Tracker](https://github.com/yichengwang4242/woolworths-nz-price-tracker) saves weekly grocery prices and shows whether a deal is actually unusual. It came from promotion cycles I kept noticing during my part-time shifts.
+
 ## What I'm curious about lately
 
-- Finding useful patterns inside messy, everyday data
 - Making game choices matter instead of only changing the next line of text
+- Giving a whole deck of cards one look without making the characters look alike
+- Finding useful patterns inside messy, everyday data
 - Automating repetitive tasks that quietly waste time
 
 ## Tools I keep reaching for
